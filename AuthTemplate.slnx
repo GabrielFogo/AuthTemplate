@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AuthTemplate.Api/AuthTemplate.Api.csproj" />
+    <Project Path="src/AuthTemplate.Application/AuthTemplate.Application.csproj" />
+    <Project Path="src/AuthTemplate.CrossCutting/AuthTemplate.CrossCutting.csproj" />
+    <Project Path="src/AuthTemplate.Domain/AuthTemplate.Domain.csproj" />
+    <Project Path="src/AuthTemplate.Infrastructure/AuthTemplate.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AuthTemplate.Integration/AuthTemplate.Integration.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,70 @@
+## Claude / agent tooling
+.claude/
+
+## Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+[Oo]ut/
+artifacts/
+
+## Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+## Test results
+[Tt]est[Rr]esults/
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+coverage*.info
+
+## .NET
+project.lock.json
+project.fragment.lock.json
+*.nuget.props
+*.nuget.targets
+*.nupkg
+*.snupkg
+.packages/
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+## Rider
+*.sln.iml
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Environment files
+*.env
+.env
+.env.*
+!.env.example
+
+## Logs
+*.log
+
+## EF Core
+*.db
+*.db-shm
+*.db-wal
+
+## User-specific local settings
+appsettings.*.local.json
+secrets.json
